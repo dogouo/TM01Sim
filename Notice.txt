@@ -1,0 +1,14 @@
+TM01 Field Simulator   /   FCU campus
+Windows x64 edition · 1.0.0
+
+For virtual simulation and education. The mower, geofence, dynamics, positioning and sensor data are simulated estimates. Do not use the program to operate a real machine. This application contains no physical actuator driver. The local API is plain TCP and is intended for loopback or a trusted encrypted tunnel only.
+
+This independent simulation does not represent or imply endorsement by Feng Chia University. The map is an approximation, not survey data. Elevation reference: Taiwan Ministry of the Interior, National Land Surveying and Mapping Center, 20 m DTM, Xitun 95213026, 2017-08-17, 2026 dataset. Government Data Open License v1.0. Local terrain was modified.
+https://data.gov.tw/dataset/178729
+https://data.gov.tw/license
+Vegetation and surfaces derived in part from Poly Haven CC0 assets. Vehicle reference mesh from Mint (realistic-modern-car, CC0). Original project meshes, terrain and textures are distributed only as cooked game content.
+
+TM01 Field Simulator uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+The engine is provided as integrated in this application only. To the extent allowed by applicable law, no warranty, representation or liability for the engine is assumed by Epic Games or its affiliates. No source code license is granted by the public release.
