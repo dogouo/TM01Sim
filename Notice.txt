@@ -1,5 +1,5 @@
 TM01 Field Simulator   /   FCU campus
-Windows x64 edition · 3.0.0
+Windows x64 edition · 3.1.0
 
 For virtual simulation and education. The mower, geofence, dynamics, positioning and sensor data are simulated estimates. Do not use the program to operate a real machine. This application contains no physical actuator driver. The local API is plain TCP and is intended for loopback or a trusted encrypted tunnel only.
 
