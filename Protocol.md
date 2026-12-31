@@ -15,7 +15,7 @@ Native simulation runs in Unreal Engine. Use one stream socket per client thread
 | `{"op":"state"}` | Current telemetry. Read-only in both modes. |
 | `{"op":"drive","seq":1,"left":0.4,"right":0.6,"blade":false}` | Track linear velocities in m/s from −2 to 2. Positive forward. One controller at a time in API mode. Send at 10–20 Hz. No remote unlock or mode switch. |
 | `{"op":"stop"}` | Latched emergency stop. Press Enter locally after correcting the condition. |
-| `{"op":"fence"}` | Polygon vertices and swept safety radius in metres. The operator edits the fence on the simulator. |
+| `{"op":"fence"}` | Outer polygon vertices (`polygon`), keep-out exclusion rings (`holes`, e.g. pond), and swept safety radius in metres. The operator edits the fence on the simulator. |
 | `{"op":"camera","eye":"front"}` | 960 × 540 JPEG, 90° horizontal field of view. Use rear for the second camera. Up to about 10 unique frames per simulated second per eye. Check time to discard duplicates. |
 
 For a rigid differential drive with track separation 0.50 m, left = linear velocity − 0.25 × yaw rate and right = linear velocity + 0.25 × yaw rate. This converts a setpoint only. Ground slip, torque limits and collisions determine actual movement.
